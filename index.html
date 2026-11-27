@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Visual Studio 2022 hakkında kapsamlı, modern ve etkileşimli bilgi sitesi.">
+  <title>Visual Studio 2022 — Geliştirici Ansiklopedisi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="progressBar"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="vs-logo">VS</div>
+      <div>
+        <strong>Visual Studio</strong>
+        <span>Geliştirici Ansiklopedisi</span>
+      </div>
+    </div>
+    <nav class="main-nav">
+      <a href="#genel">Genel Bakış</a>
+      <a href="#ozellikler">Özellikler</a>
+      <a href="#kurulum">Kurulum</a>
+      <a href="#ide">IDE</a>
+      <a href="#diller">Diller</a>
+      <a href="#debug">Debug</a>
+    </nav>
+    <button class="icon-btn" id="themeToggle" aria-label="Tema değiştir">☾</button>
+    <button class="mobile-menu" id="mobileMenu">☰</button>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-title">İçindekiler</div>
+      <a class="toc-link active" href="#genel">01 · Genel Bakış</a>
+      <a class="toc-link" href="#tarihce">02 · Tarihçe</a>
+      <a class="toc-link" href="#surumler">03 · Sürümler</a>
+      <a class="toc-link" href="#ozellikler">04 · Özellikler</a>
+      <a class="toc-link" href="#kurulum">05 · Kurulum</a>
+      <a class="toc-link" href="#arayuz">06 · Arayüz</a>
+      <a class="toc-link" href="#ide">07 · IDE Yapısı</a>
+      <a class="toc-link" href="#proje">08 · Proje ve Solution</a>
+      <a class="toc-link" href="#diller">09 · Programlama Dilleri</a>
+      <a class="toc-link" href="#debug">10 · Debugging</a>
+      <a class="toc-link" href="#git">11 · Git ve GitHub</a>
+      <a class="toc-link" href="#extensions">12 · Extensions</a>
+      <a class="toc-link" href="#terminal">13 · Terminal</a>
+      <a class="toc-link" href="#build">14 · Build / Compile</a>
+      <a class="toc-link" href="#test">15 · Test</a>
+      <a class="toc-link" href="#ai">16 · AI Araçları</a>
+      <a class="toc-link" href="#performans">17 · Performans</a>
+      <a class="toc-link" href="#gereksinimler">18 · Sistem Gereksinimleri</a>
+      <a class="toc-link" href="#karsilastirma">19 · VS / VS Code</a>
+      <a class="toc-link" href="#sss">20 · SSS</a>
+    </aside>
+
+    <main class="content">
+      <section class="hero" id="genel">
+        <div class="hero-copy">
+          <div class="eyebrow">MICROSOFT DEVELOPMENT PLATFORM</div>
+          <h1>Visual Studio <span>2022</span></h1>
+          <p class="hero-lead">Kod yazmaktan uygulamayı derlemeye, hata ayıklamadan test ve dağıtıma kadar yazılım geliştirme sürecini tek bir profesyonel ortamda bir araya getiren IDE.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#kurulum">Kurulumu Öğren</a>
+            <a class="btn secondary" href="#ide">IDE'yi Keşfet</a>
+          </div>
+          <div class="hero-meta">
+            <span>● Windows</span>
+            <span>● C#</span>
+            <span>● C++</span>
+            <span>● .NET</span>
+            <span>● Python</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="window-card">
+            <div class="window-top"><i></i><i></i><i></i><span>Program.cs — Visual Studio</span></div>
+            <pre><code><span class="kw">using</span> System;
+
+<span class="kw">class</span> Program
+{
+    <span class="kw">static void</span> Main()
+    {
+        Console.WriteLine(
+            <span class="str">"Hello, Visual Studio!"</span>
+        );
+    }
+}</code></pre>
+            <div class="status-line">✓ Build succeeded · 0 errors · 0 warnings</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="quick-stats">
+        <div><strong>IDE</strong><span>Entegre geliştirme ortamı</span></div>
+        <div><strong>2022</strong><span>64-bit Visual Studio ailesi</span></div>
+        <div><strong>.NET</strong><span>Modern uygulama geliştirme</span></div>
+        <div><strong>Git</strong><span>Entegre sürüm kontrolü</span></div>
+      </section>
+
+      <div class="article-grid">
+        <article>
+          <section id="tarihce" class="article-section">
+            <div class="section-kicker">02 · TARİHÇE</div>
+            <h2>Visual Studio nedir?</h2>
+            <p>Visual Studio, Microsoft tarafından geliştirilen ve yazılım geliştiricilerin kod yazması, projelerini yönetmesi, derlemesi, test etmesi, hata ayıklaması ve uygulamalarını yayınlaması için kullanılan kapsamlı bir entegre geliştirme ortamıdır (IDE).</p>
+            <p>Visual Studio 2022, özellikle modern .NET geliştirme, C#, C++, web, masaüstü, mobil, bulut ve çeşitli kurumsal geliştirme senaryolarında kullanılan bir geliştirme platformıdır.</p>
+            <div class="info-box">
+              <strong>IDE ne demek?</strong>
+              <p>IDE, “Integrated Development Environment” ifadesinin kısaltmasıdır. Kod editörü, derleyici araçları, debugger, proje yönetimi, test ve sürüm kontrolü gibi araçları tek uygulamada toplar.</p>
+            </div>
+          </section>
+
+          <section id="surumler" class="article-section">
+            <div class="section-kicker">03 · SÜRÜMLER</div>
+            <h2>Community, Professional ve Enterprise</h2>
+            <div class="cards three">
+              <div class="feature-card">
+                <div class="card-icon">C</div>
+                <h3>Community</h3>
+                <p>Öğrenciler, bireysel geliştiriciler ve açık kaynak projeleri için güçlü ve ücretsiz bir sürümdür.</p>
+                <span class="tag">Başlangıç / Öğrenci</span>
+              </div>
+              <div class="feature-card">
+                <div class="card-icon">P</div>
+                <h3>Professional</h3>
+                <p>Bireysel profesyoneller ve küçük ekipler için daha gelişmiş geliştirme ve işbirliği özellikleri sunar.</p>
+                <span class="tag">Profesyonel</span>
+              </div>
+              <div class="feature-card">
+                <div class="card-icon">E</div>
+                <h3>Enterprise</h3>
+                <p>Büyük ekipler ve kurumsal yazılım geliştirme süreçleri için gelişmiş araçlar sağlar.</p>
+                <span class="tag">Kurumsal</span>
+              </div>
+            </div>
+          </section>
+
+          <section id="ozellikler" class="article-section">
+            <div class="section-kicker">04 · ÖZELLİKLER</div>
+            <h2>Visual Studio'nun güçlü tarafları</h2>
+            <div class="feature-list">
+              <div><b>01</b><span><strong>Akıllı kod editörü</strong><small>Otomatik tamamlama, hata önerileri, yeniden düzenleme ve kod navigasyonu.</small></span></div>
+              <div><b>02</b><span><strong>Gelişmiş Debugger</strong><small>Breakpoint, step-by-step çalışma, değişken inceleme ve call stack.</small></span></div>
+              <div><b>03</b><span><strong>Solution Explorer</strong><small>Projeleri, klasörleri, sınıfları, kaynakları ve bağımlılıkları yönetme.</small></span></div>
+              <div><b>04</b><span><strong>Git entegrasyonu</strong><small>Repository, branch, commit, pull, push ve merge işlemleri.</small></span></div>
+              <div><b>05</b><span><strong>Test araçları</strong><small>Unit test oluşturma, çalıştırma ve test sonuçlarını takip etme.</small></span></div>
+              <div><b>06</b><span><strong>Extensions</strong><small>IDE'nin işlevlerini Marketplace üzerinden eklentilerle genişletme.</small></span></div>
+            </div>
+          </section>
+
+          <section id="kurulum" class="article-section">
+            <div class="section-kicker">05 · KURULUM</div>
+            <h2>Visual Studio 2022 nasıl kurulur?</h2>
+            <div class="steps">
+              <div class="step"><span>01</span><div><h3>Installer'ı aç</h3><p>Visual Studio Installer üzerinden kuruluma başla.</p></div></div>
+              <div class="step"><span>02</span><div><h3>Workload seç</h3><p>Örneğin C# için “.NET desktop development”, web için ASP.NET ve web geliştirme araçlarını seç.</p></div></div>
+              <div class="step"><span>03</span><div><h3>Bileşenleri kontrol et</h3><p>İhtiyacın olan SDK, runtime, debugger ve araçların seçili olduğundan emin ol.</p></div></div>
+              <div class="step"><span>04</span><div><h3>Install</h3><p>Kurulum tamamlandıktan sonra Visual Studio'yu başlat ve Microsoft hesabıyla oturum aç.</p></div></div>
+            </div>
+            <div class="warning-box"><b>Not:</b> Kurulumda her workload'u seçmek zorunda değilsin. İhtiyacın olmayan bileşenleri yüklememek disk alanı ve kurulum süresi açısından daha mantıklıdır.</div>
+          </section>
+
+          <section id="arayuz" class="article-section">
+            <div class="section-kicker">06 · ARAYÜZ</div>
+            <h2>Visual Studio arayüzünü tanıyalım</h2>
+            <div class="ide-map">
+              <div class="map-toolbar">MENU · TOOLBAR · SEARCH · DEBUG</div>
+              <div class="map-main">
+                <div class="map-side">Solution<br>Explorer<br><br>Properties</div>
+                <div class="map-editor">CODE EDITOR<br><br><span>Program.cs</span><br><br><code>public class App { }</code></div>
+                <div class="map-bottom">OUTPUT · TERMINAL · ERROR LIST · TEST RESULTS</div>
+              </div>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Bölüm</th><th>Görevi</th></tr></thead>
+                <tbody>
+                  <tr><td>Solution Explorer</td><td>Solution ve projelerin dosya/klasör yapısını gösterir.</td></tr>
+                  <tr><td>Code Editor</td><td>Kodların yazıldığı ve düzenlendiği ana çalışma alanıdır.</td></tr>
+                  <tr><td>Properties</td><td>Seçilen nesnenin özelliklerini görüntüler ve düzenler.</td></tr>
+                  <tr><td>Error List</td><td>Derleme hatalarını, uyarıları ve kod analiz sonuçlarını listeler.</td></tr>
+                  <tr><td>Output</td><td>Build ve araçların ürettiği ayrıntılı çıktıları gösterir.</td></tr>
+                  <tr><td>Terminal</td><td>Komut satırı işlemlerini IDE içinden yapmayı sağlar.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="ide" class="article-section">
+            <div class="section-kicker">07 · IDE YAPISI</div>
+            <h2>IDE'nin çalışma mantığı</h2>
+            <p>Bir Visual Studio projesi genellikle bir solution içinde bulunur. Solution, bir veya daha fazla projeyi aynı geliştirme ortamında organize eden üst düzey yapıdır.</p>
+            <div class="flow">
+              <span>Solution</span><i>→</i><span>Project</span><i>→</i><span>Source Code</span><i>→</i><span>Build</span><i>→</i><span>Run / Debug</span>
+            </div>
+            <h3>Solution ve Project arasındaki fark</h3>
+            <p><strong>Project</strong>, belirli bir uygulamanın kaynaklarını ve yapılandırmasını içerir. <strong>Solution</strong> ise birden fazla projeyi bir arada tutabilir. Örneğin bir web uygulaması, API ve test projesi aynı solution içerisinde yer alabilir.</p>
+          </section>
+
+          <section id="proje" class="article-section">
+            <div class="section-kicker">08 · PROJE</div>
+            <h2>Yeni proje oluşturmak</h2>
+            <div class="code-panel">
+              <div class="code-head"><span>C# · Console App</span><button class="copy-code">Kopyala</button></div>
+              <pre><code><span class="kw">using</span> System;
+
+<span class="kw">class</span> Program
+{
+    <span class="kw">static void</span> Main()
+    {
+        Console.WriteLine(<span class="str">"Merhaba Dünya!"</span>);
+    }
+}</code></pre>
+            </div>
+            <p>Yeni proje ekranında proje türü, framework, proje adı ve konum gibi seçenekler belirlenir. Visual Studio seçilen şablona göre temel klasör ve dosya yapısını oluşturur.</p>
+          </section>
+
+          <section id="diller" class="article-section">
+            <div class="section-kicker">09 · DİLLER</div>
+            <h2>Hangi diller desteklenir?</h2>
+            <div class="language-grid">
+              <div><strong>C#</strong><span>.NET ekosistemi</span></div>
+              <div><strong>C++</strong><span>Native / performans</span></div>
+              <div><strong>Python</strong><span>Script / veri / AI</span></div>
+              <div><strong>JavaScript</strong><span>Web / Node.js</span></div>
+              <div><strong>TypeScript</strong><span>Tip güvenli web</span></div>
+              <div><strong>Visual Basic</strong><span>.NET uygulamaları</span></div>
+              <div><strong>F#</strong><span>Fonksiyonel programlama</span></div>
+            </div>
+          </section>
+
+          <section id="debug" class="article-section">
+            <div class="section-kicker">10 · DEBUGGING</div>
+            <h2>Debugging nedir?</h2>
+            <p>Debugging, programın beklenmeyen davranışlarını inceleyip hatanın kaynağını bulma sürecidir. Visual Studio debugger'ı kodun çalışmasını kontrollü biçimde durdurabilir ve programın o andaki durumunu incelemeni sağlar.</p>
+            <div class="debug-grid">
+              <div><b>Breakpoint</b><span>Kodun belirli satırında çalışmayı durdurur.</span></div>
+              <div><b>Step Over</b><span>Mevcut satırı çalıştırıp sonraki satıra geçer.</span></div>
+              <div><b>Step Into</b><span>Çağrılan metodun içine girer.</span></div>
+              <div><b>Watch</b><span>Seçilen değişkenleri takip eder.</span></div>
+              <div><b>Call Stack</b><span>Metot çağrılarının izini gösterir.</span></div>
+              <div><b>Locals</b><span>Mevcut kapsamda bulunan değişkenleri gösterir.</span></div>
+            </div>
+          </section>
+
+          <section id="git" class="article-section">
+            <div class="section-kicker">11 · GIT</div>
+            <h2>Git ve GitHub kullanımı</h2>
+            <p>Visual Studio, Git tabanlı sürüm kontrolünü IDE içerisinde kullanmana izin verir. Böylece terminale geçmeden repository yönetimi, commit ve branch işlemlerini yapabilirsin.</p>
+            <div class="git-timeline">
+              <span>Changes</span><b>→</b><span>Stage</span><b>→</b><span>Commit</span><b>→</b><span>Push</span><b>→</b><span>Remote</span>
+            </div>
+          </section>
+
+          <section id="extensions" class="article-section">
+            <div class="section-kicker">12 · EXTENSIONS</div>
+            <h2>Extensions nedir?</h2>
+            <p>Extensions, Visual Studio'nun özelliklerini genişleten eklentilerdir. Kod yazma deneyimini, görünümü, üretkenliği veya belirli framework'lerle çalışma şeklini değiştirebilirler.</p>
+            <div class="extension-note"><strong>İpucu:</strong> Çok fazla eklenti kurmak yerine gerçekten kullandığın eklentileri seç. Gereksiz eklentiler açılış ve çalışma performansını etkileyebilir.</div>
+          </section>
+
+          <section id="terminal" class="article-section">
+            <div class="section-kicker">13 · TERMINAL</div>
+            <h2>Entegre Terminal</h2>
+            <p>Visual Studio içindeki terminal sayesinde Git, dotnet CLI, npm ve diğer komut satırı araçlarını IDE'den ayrılmadan kullanabilirsin.</p>
+            <div class="terminal-window">
+              <div>$ dotnet --info</div>
+              <div>$ dotnet build</div>
+              <div>$ dotnet run</div>
+              <div>$ git status</div>
+            </div>
+          </section>
+
+          <section id="build" class="article-section">
+            <div class="section-kicker">14 · BUILD</div>
+            <h2>Build ve Compile</h2>
+            <p>Build işlemi, kaynak kodunun hedef platformda çalıştırılabilir çıktılara dönüştürülmesi sürecinin parçasıdır. C# projelerinde MSBuild ve .NET araç zinciri önemli rol oynar.</p>
+            <div class="build-box"><span>Source</span><i>→</i><span>Compiler</span><i>→</i><span>Assemblies / Output</span><i>→</i><span>Application</span></div>
+          </section>
+
+          <section id="test" class="article-section">
+            <div class="section-kicker">15 · TEST</div>
+            <h2>Test Explorer</h2>
+            <p>Test araçları uygulamanın beklenen davranışı sağlayıp sağlamadığını kontrol etmeye yardımcı olur. Unit test'ler özellikle küçük fonksiyon ve sınıfların davranışlarını doğrulamak için kullanılır.</p>
+            <div class="test-result">
+              <div>✓ CalculatorTests.Add_ShouldReturnSum <b>Passed</b></div>
+              <div>✓ UserServiceTests.Create_ShouldCreateUser <b>Passed</b></div>
+              <div>○ ApiTests.Get_ShouldReturnData <b>Not Run</b></div>
+            </div>
+          </section>
+
+          <section id="ai" class="article-section">
+            <div class="section-kicker">16 · AI</div>
+            <h2>AI destekli geliştirme</h2>
+            <p>Güncel Visual Studio dokümantasyonu, GitHub Copilot ve diğer AI destekli geliştirme özelliklerini kod tamamlama, soru-cevap, refactoring, test ve debugging gibi senaryolarda ele alıyor.</p>
+            <div class="ai-card">
+              <div class="ai-orb">✦</div>
+              <div><strong>AI ile çalışma</strong><p>Kodu açıklatma, olası hataları anlamlandırma, test fikirleri üretme ve tekrarlayan kodları iyileştirme gibi görevlerde yardımcı olabilir.</p></div>
+            </div>
+          </section>
+
+          <section id="performans" class="article-section">
+            <div class="section-kicker">17 · PERFORMANS</div>
+            <h2>Performans için öneriler</h2>
+            <ul class="check-list">
+              <li>SSD kullanmak genel geliştirme deneyimini iyileştirir.</li>
+              <li>İhtiyacın olmayan workload ve extension'ları yükleme.</li>
+              <li>Büyük solution'larda yalnızca gerekli projeleri açmaya dikkat et.</li>
+              <li>Güncel Visual Studio sürümlerini ve SDK'ları takip et.</li>
+              <li>RAM miktarı büyük projelerde önemli bir etkendir.</li>
+            </ul>
+          </section>
+
+          <section id="gereksinimler" class="article-section">
+            <div class="section-kicker">18 · SİSTEM GEREKSİNİMLERİ</div>
+            <h2>Visual Studio 2022 sistem gereksinimleri</h2>
+            <div class="requirements">
+              <div><span>İşletim sistemi</span><strong>Desteklenen 64-bit Windows sürümleri</strong></div>
+              <div><span>İşlemci</span><strong>ARM64 veya x64; 4 çekirdek veya üstü önerilir</strong></div>
+              <div><span>RAM</span><strong>Minimum 4 GB; tipik profesyonel kullanım için 16 GB önerilir</strong></div>
+              <div><span>Disk</span><strong>Kurulu özelliklere göre geniş alan gerekebilir; tipik kurulum 20–50 GB boş alan kullanabilir</strong></div>
+              <div><span>Ekran</span><strong>Minimum 1366×768; 1920×1080 veya üzeri önerilir</strong></div>
+            </div>
+            <p class="source-note">Bu bölüm Microsoft Learn'deki Visual Studio 2022 sistem gereksinimleri dokümanındaki bilgiler temel alınarak hazırlanmıştır.</p>
+          </section>
+
+          <section id="karsilastirma" class="article-section">
+            <div class="section-kicker">19 · KARŞILAŞTIRMA</div>
+            <h2>Visual Studio ve Visual Studio Code</h2>
+            <div class="compare-table">
+              <div class="compare-head"><span>Özellik</span><span>Visual Studio</span><span>VS Code</span></div>
+              <div><span>IDE kapsamı</span><b>Çok kapsamlı</b><span>Editör odaklı</span></div>
+              <div><span>Debugger</span><b>Gelişmiş</b><span>Genişletilebilir</span></div>
+              <div><span>.NET geliştirme</span><b>Çok güçlü</b><span>Güçlü</span></div>
+              <div><span>Proje yönetimi</span><b>Solution / Project</b><span>Workspace</span></div>
+              <div><span>Extension</span><b>Var</b><span>Çok geniş ekosistem</span></div>
+            </div>
+          </section>
+
+          <section id="sss" class="article-section">
+            <div class="section-kicker">20 · SSS</div>
+            <h2>Sık sorulan sorular</h2>
+            <div class="faq">
+              <button>Visual Studio ücretsiz mi?<span>+</span></button>
+              <div>Community sürümü belirli kullanıcı ve kullanım koşulları kapsamında ücretsizdir. Professional ve Enterprise farklı lisanslama seçeneklerine sahiptir.</div>
+              <button>Visual Studio ile oyun yapılır mı?<span>+</span></button>
+              <div>Evet. Özellikle C++ geliştirme ve çeşitli oyun motorlarıyla çalışma senaryolarında kullanılabilir.</div>
+              <button>Visual Studio sadece C# için mi?<span>+</span></button>
+              <div>Hayır. C#, C++, Python, JavaScript, TypeScript, Visual Basic ve F# gibi birçok dil ve teknolojiyle çalışabilir.</div>
+              <button>Visual Studio Code ile aynı şey mi?<span>+</span></button>
+              <div>Hayır. İsimleri benzer olsa da farklı ürünlerdir. Visual Studio tam özellikli bir IDE iken Visual Studio Code daha hafif ve genişletilebilir bir kod editörüdür.</div>
+            </div>
+          </section>
+        </article>
+
+        <aside class="right-column">
+          <div class="side-card sticky-card">
+            <h3>Bu sayfada</h3>
+            <a href="#genel">Visual Studio 2022</a>
+            <a href="#ozellikler">Temel özellikler</a>
+            <a href="#debug">Debugger</a>
+            <a href="#git">Git / GitHub</a>
+            <a href="#ai">AI geliştirme</a>
+            <a href="#gereksinimler">Sistem gereksinimleri</a>
+          </div>
+          <div class="side-card">
+            <h3>Hızlı arama</h3>
+            <input id="searchInput" type="search" placeholder="Konuda ara...">
+            <div id="searchResults"></div>
+          </div>
+          <div class="side-card accent-card">
+            <span class="mini-label">GELİŞTİRİCİ NOTU</span>
+            <h3>Önce debugger'ı öğren.</h3>
+            <p>Yeni başlayanların en çok işine yarayan araçlardan biri breakpoint ve debugger'dır.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <button id="backTop" class="back-top">↑</button>
+  <div id="toast" class="toast">Kopyalandı!</div>
+  <footer>
+    <div><strong>Visual Studio 2022 — Geliştirici Ansiklopedisi</strong><span>Eğitim amaçlı hazırlanmış bağımsız arayüz.</span></div>
+    <div>© 2026 · HTML · CSS · JavaScript</div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
